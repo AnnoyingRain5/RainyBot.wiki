@@ -42,7 +42,7 @@ While other methods may be possible, the recommended approach is to use ISO 639-
 
 A list of these codes can be found on [this Wikipedia article](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
 
-### Step 3: Setting Up the Channel Group
+### Step 4: Setting Up the Channel Group
 
 By now you should know the following:
 * the channel ID for EACH channel in the channel group
