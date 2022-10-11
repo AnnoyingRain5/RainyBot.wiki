@@ -36,11 +36,17 @@ Info on how to do this can be found [here](https://support.discord.com/hc/en-us/
 
 Note that once developer mode is enabled, you can just right-click the channel and select "copy ID" to copy it's ID to your clipboard.
 
+### Step 3: ISO 639-1 language codes
+
+While other methods may be possible, the recommended approach is to use ISO 639-1 language codes for the `language` parameter.
+
+A list of these codes can be found on [this Wikipedia article](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)
+
 ### Step 3: Setting Up the Channel Group
 
 By now you should know the following:
 * the channel ID for EACH channel in the channel group
-* the language of each channel in the group
+* the ISO 639-1 code of each channel in the group
 * the link to each channel's webhook
 
 You can now run the command `/translator channelgroup create` followed by the information you have previously collected
